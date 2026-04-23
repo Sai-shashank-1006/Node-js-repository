@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <main class="app">
+    <section class="card">
+      <p class="eyebrow">Experiment 4</p>
+      <h1>Weather Dashboard</h1>
+      <p>Uses ES6 features, async/await, Fetch API, and Chart.js.</p>
+      <div class="search-row">
+        <input id="cityInput" type="text" placeholder="Enter city name">
+        <button id="searchBtn">Get Weather</button>
+      </div>
+      <p class="hint">Add your OpenWeatherMap API key in `script.js` before running with live data.</p>
+      <div id="result" class="result"></div>
+    </section>
+    <section class="card">
+      <canvas id="weatherChart" height="240"></canvas>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

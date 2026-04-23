@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef3fb;
+  color: #162033;
+}
+
+.app-shell {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.eyebrow {
+  color: #0d6efd;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.nav {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #33415c;
+  font-weight: 700;
+}
+
+.nav a.active {
+  color: #0d6efd;
+}
+
+.content-card {
+  margin-top: 24px;
+  background: #fff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 12px 30px rgba(22, 32, 51, 0.08);
+}
+
+.form-grid {
+  display: grid;
+  gap: 16px;
+  max-width: 420px;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  font-weight: 700;
+}
+
+input,
+button {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #cfd7e6;
+}
+
+button {
+  background: #0d6efd;
+  color: white;
+  cursor: pointer;
+}
